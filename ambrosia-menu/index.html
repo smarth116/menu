@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ambrosia Drink Menu</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Open+Sans&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+      color: #333;
+      display: flex;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .menu-container {
+      max-width: 600px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      padding: 2rem 3rem;
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      font-family: 'Fredoka One', cursive;
+      font-size: 3rem;
+      color: #ff6f61;
+      margin-bottom: 0.2rem;
+    }
+
+    h2 {
+      font-family: 'Fredoka One', cursive;
+      font-size: 1.8rem;
+      color: #ff6f61;
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #ff6f61;
+      display: inline-block;
+      padding-bottom: 0.2rem;
+    }
+
+    .menu-section {
+      margin-bottom: 2rem;
+      text-align: left;
+    }
+
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .menu-item .price {
+      font-weight: 700;
+      color: #ff6f61;
+    }
+
+    .menu-item .size {
+      font-weight: 400;
+      font-size: 0.9rem;
+      color: #777;
+      margin-left: 0.5rem;
+    }
+
+    .footer {
+      font-size: 0.9rem;
+      color: #555;
+      margin-top: 2rem;
+      font-style: italic;
+    }
+
+    .drink-images {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      width: 120px;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .drink-images img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 1rem;
+      }
+      .menu-container {
+        padding: 1.5rem 2rem;
+        max-width: 100%;
+      }
+      .drink-images {
+        position: static;
+        flex-direction: row;
+        justify-content: center;
+        margin-bottom: 1rem;
+        width: 100%;
+      }
+      .drink-images img {
+        width: 80px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="menu-container">
+    <h1>AMBROSIA</h1>
+    <div class="drink-images">
+      <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=80&q=80" alt="Juice Glass" />
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=80&q=80" alt="Smoothie" />
+    </div>
+
+    <div class="menu-section">
+      <h2>Fresh Juices</h2>
+      <div class="menu-item"><span>Mix Fruits</span><span><span class="size">16 oz</span> <span class="price">$6.99</span></span></div>
+      <div class="menu-item"><span>Lemony Lemon</span><span><span class="size">16 oz</span> <span class="price">$6.99</span></span></div>
+      <div class="menu-item"><span>Radiant Twist</span><span><span class="size">16 oz</span> <span class="price">$5.99</span></span></div>
+      <div class="menu-item"><span>Green Glow</span><span><span class="size">16 oz</span> <span class="price">$7.99</span></span></div>
+      <div class="menu-item"><span>Blushing Ruby</span><span><span class="size">16 oz</span> <span class="price">$6.99</span></span></div>
+      <div class="menu-item"><span>Pink Berries</span><span><span class="size">16 oz</span> <span class="price">$7.99</span></span></div>
+    </div>
+
+    <div class="menu-section">
+      <h2>Special Drinks</h2>
+      <div class="menu-item"><span>Berry Bliss Smoothie</span><span><span class="price">$8.99</span></span></div>
+      <div class="menu-item"><span>Wild Berry Lemonade</span><span><span class="price">$8.99</span></span></div>
+      <div class="menu-item"><span>Raspberry Drem Fizz</span><span><span class="price">$8.99</span></span></div>
+      <div class="menu-item"><span>Berrylicious Punch</span><span><span class="price">$8.99</span></span></div>
+      <div class="menu-item"><span>Blueberry Burst Shake</span><span><span class="price">$8.99</span></span></div>
+    </div>
+
+    <div class="footer">
+      www.ambrosia.juice.com
+    </div>
+  </div>
+</body>
+</html>
